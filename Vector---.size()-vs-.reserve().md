@@ -85,5 +85,102 @@ http://en.cppreference.com/w/cpp/container/vector/reserve
 http://en.cppreference.com/w/cpp/container/vector/resize
 
 Effective STL, 2001, Scott Meyers
+'
 
- 
+
+
+
+
+
+
+
+
+int main(){ // 선언&초기화
+    vector<int> a(5);
+    for(int i=0; i<5; i++){
+        a.push_back(1);
+        cout << a[i] << ' ';
+    }
+}
+ ----> << 0, 0, 0, 0, 0 >> 
+
+
+
+int main(){ // resize
+    vector<int> a;
+    a.resize(5);
+    for(int i=0; i<5; i++){
+        a.push_back(1);
+        cout << a[i] << ' ';
+    }
+}
+
+  ----> << 0, 0, 0, 0, 0 >> 
+
+
+
+int main(){ // reserve
+    vector<int> a;
+    a.reserve(5);
+    for(int i=0; i<5; i++){
+        a.push_back(1);
+        cout << a[i] << ' ';
+    }
+}
+
+ ----> << 1, 1, 1, 1, 1 >>
+
+int main(){
+    vector<int> a;
+    a.resize(5);
+    for(int i=0; i<5; i++){
+        a[i] = 1;
+        cout << a[i] << ' ';
+    }
+    cout << endl << a.size() << endl << a.capacity();
+}
+
+  ----> << 1, 1, 1, 1, 1, 5, 5 >> 
+
+
+int main(){ .reserve() && indexing
+    vector<int> a;
+    a.reserve(5);
+    for(int i=0; i<5; i++){
+        a[i] = 1;
+        cout << a[i] << ' ';
+    }
+    cout << endl << a.size() << endl << a.capacity();
+}
+
+  ----> << 1, 1, 1, 1, 1, 0, 5 >> 
+
+
+
+int main(){ // .reserve() && push_back.()
+    vector<int> a;
+    a.reserve(5);
+    for(int i=0; i<5; i++){
+        a.push_back(1);
+        cout << a[i] << ' ';
+    }
+    cout << endl << a.size() << endl << a.capacity();
+}
+
+  ----> << 1, 1, 1, 1, 1, 5, 5 >> 
+
+
+
+
+int main(){ // .resize() & .push_back()
+    vector<int> a;
+    a.resize(5);
+    for(int i=0; i<5; i++){
+        a.push_back(1);
+        cout << a[i] << ' ';
+    }
+    cout << endl << a.size() << endl << a.capacity();
+}
+
+  ----> << 0, 0, 0, 0, 0, 10, 10 >> 
+
