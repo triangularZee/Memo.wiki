@@ -10,7 +10,7 @@ Because the ranges used by functions of the standard library do not include the 
 If the container is empty, this function returns the same as vector::begin.
 
 
-**# Return iterator to beginning**
+# **Return iterator to beginning**
 
 Returns an iterator pointing to the first element in the vector.
 
