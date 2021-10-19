@@ -15,3 +15,9 @@ Welcome to the Memo wiki!
 > [변수명 작성 Tip](https://github.com/triangularZee/Memo/wiki/변수명-작성-Tip)
 
 > [어셈블리를 통해 확인한 몇가지](https://github.com/triangularZee/Memo/wiki/어셈블리를-통해-확인한-몇가지)
+
+> [프로그래밍 언어론](https://github.com/triangularZee/Memo/wiki/Terminology-in-Programming-Language)
+***
+
+***
+
