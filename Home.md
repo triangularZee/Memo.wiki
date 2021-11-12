@@ -17,6 +17,8 @@ Welcome to the Memo wiki!
 > [어셈블리를 통해 확인한 몇가지](https://github.com/triangularZee/Memo/wiki/어셈블리를-통해-확인한-몇가지)
 
 > [Terminology in 프로그래밍 언어론](https://github.com/triangularZee/Memo/wiki/Terminology-in-Programming-Language)
+
+> [2의 보수 표현법](https://blog.naver.com/shine4701/222566302207)
 ***
 
 ***
